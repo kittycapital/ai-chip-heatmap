@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-05 03:21",
+  "updated": "2026-12-08 07:25",
   "etfs": {
     "SMH": {
       "ticker": "SMH",
       "name": "반도체 ETF",
       "desc": "VanEck Semiconductor",
       "color": "#3b82f6",
-      "currentPrice": 440.79,
+      "currentPrice": 423.32,
       "performance": {
-        "1W": 0.17,
-        "1M": -12.59,
-        "3M": -22.26,
-        "YTD": 18.08,
-        "12M": 21.35
+        "1W": -5.77,
+        "1M": -5.45,
+        "3M": -26.22,
+        "YTD": 13.4,
+        "12M": 17.43
       }
     },
     "SOXX": {
@@ -20,13 +20,13 @@
       "name": "반도체 ETF",
       "desc": "iShares Semiconductor",
       "color": "#6366f1",
-      "currentPrice": 137.6,
+      "currentPrice": 131.86,
       "performance": {
-        "1W": 2.63,
-        "1M": -8.35,
-        "3M": -20.54,
-        "YTD": 31.82,
-        "12M": 33.87
+        "1W": -4.39,
+        "1M": -0.03,
+        "3M": -25.09,
+        "YTD": 26.33,
+        "12M": 29.57
       }
     },
     "BOTZ": {
@@ -34,13 +34,13 @@
       "name": "로보틱스 & AI ETF",
       "desc": "Global X Robotics & AI",
       "color": "#10b981",
-      "currentPrice": 30.39,
+      "currentPrice": 29.77,
       "performance": {
-        "1W": 0.43,
-        "1M": -7.38,
-        "3M": -15.47,
-        "YTD": -17.17,
-        "12M": -14.01
+        "1W": -4.58,
+        "1M": -2.84,
+        "3M": -16.4,
+        "YTD": -18.86,
+        "12M": -18.89
       }
     },
     "AIQ": {
@@ -48,13 +48,13 @@
       "name": "AI ETF",
       "desc": "Global X AI & Tech",
       "color": "#f59e0b",
-      "currentPrice": 56.31,
+      "currentPrice": 55.15,
       "performance": {
-        "1W": 1.5,
-        "1M": -5.95,
-        "3M": -12.45,
-        "YTD": 9.49,
-        "12M": 10.86
+        "1W": -1.99,
+        "1M": -1.78,
+        "3M": -14.26,
+        "YTD": 7.23,
+        "12M": 8.34
       }
     },
     "IGV": {
@@ -62,13 +62,13 @@
       "name": "소프트웨어 ETF",
       "desc": "iShares Software",
       "color": "#ec4899",
-      "currentPrice": 100.92,
+      "currentPrice": 98.76,
       "performance": {
-        "1W": 3.48,
-        "1M": -2.55,
-        "3M": -3.49,
-        "YTD": -1.64,
-        "12M": -5.38
+        "1W": 0.01,
+        "1M": -0.25,
+        "3M": -3.8,
+        "YTD": -3.74,
+        "12M": -8.5
       }
     },
     "SKYY": {
@@ -76,13 +76,13 @@
       "name": "클라우드 ETF",
       "desc": "First Trust Cloud",
       "color": "#06b6d4",
-      "currentPrice": 153.75,
+      "currentPrice": 150.65,
       "performance": {
-        "1W": 5.02,
-        "1M": -1.88,
-        "3M": -4.83,
-        "YTD": 20.33,
-        "12M": 17.38
+        "1W": 1.72,
+        "1M": 2.36,
+        "3M": -5.62,
+        "YTD": 17.91,
+        "12M": 14.78
       }
     },
     "QQQ": {
@@ -90,13 +90,13 @@
       "name": "나스닥100 ETF",
       "desc": "Invesco QQQ (벤치마크)",
       "color": "#a855f7",
-      "currentPrice": 654.41,
+      "currentPrice": 644.16,
       "performance": {
-        "1W": 0.53,
-        "1M": -5.43,
-        "3M": -8.88,
-        "YTD": 7.1,
-        "12M": 5.45
+        "1W": -2.13,
+        "1M": -0.45,
+        "3M": -10.24,
+        "YTD": 5.42,
+        "12M": 3.89
       }
     },
     "SPY": {
@@ -104,13 +104,13 @@
       "name": "S&P500 ETF",
       "desc": "SPDR S&P 500 (벤치마크)",
       "color": "#71717a",
-      "currentPrice": 728.08,
+      "currentPrice": 721.14,
       "performance": {
-        "1W": -0.03,
-        "1M": -5.05,
-        "3M": -5.23,
-        "YTD": 7.41,
-        "12M": 7.61
+        "1W": -1.61,
+        "1M": -1.62,
+        "3M": -5.62,
+        "YTD": 6.38,
+        "12M": 6.51
       }
     }
   }
