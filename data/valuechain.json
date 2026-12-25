@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 02:15",
+  "updated": "2026-12-25 02:10",
   "currency": "USD",
   "stocks": {
     "NVDA": {
@@ -9,13 +9,13 @@
       "category": "설계",
       "color": "#76b900",
       "currency": "USD",
-      "currentPrice": 134.93,
+      "currentPrice": 140.81,
       "performance": {
-        "1W": 13.18,
-        "1M": 7.66,
-        "3M": -40.07,
-        "YTD": -28.27,
-        "12M": -25.16
+        "1W": 14.22,
+        "1M": -14.55,
+        "3M": -37.2,
+        "YTD": -25.14,
+        "12M": -23.04
       }
     },
     "AMD": {
@@ -25,13 +25,13 @@
       "category": "설계",
       "color": "#ed1c24",
       "currency": "USD",
-      "currentPrice": 475.64,
+      "currentPrice": 487.62,
       "performance": {
-        "1W": 14.39,
-        "1M": 12.08,
-        "3M": -22.61,
-        "YTD": 112.84,
-        "12M": 122.86
+        "1W": 7.3,
+        "1M": 7.53,
+        "3M": -22.51,
+        "YTD": 118.2,
+        "12M": 126.85
       }
     },
     "AVGO": {
@@ -41,13 +41,13 @@
       "category": "설계",
       "color": "#cc0000",
       "currency": "USD",
-      "currentPrice": 388.94,
+      "currentPrice": 399.65,
       "performance": {
-        "1W": 11.35,
-        "1M": 28.0,
-        "3M": 9.77,
-        "YTD": 12.71,
-        "12M": 15.34
+        "1W": 11.01,
+        "1M": 27.69,
+        "3M": 14.28,
+        "YTD": 15.81,
+        "12M": 17.91
       }
     },
     "QCOM": {
@@ -57,13 +57,13 @@
       "category": "설계",
       "color": "#3253dc",
       "currency": "USD",
-      "currentPrice": 161.79,
+      "currentPrice": 164.19,
       "performance": {
-        "1W": 10.83,
-        "1M": 8.5,
-        "3M": -17.52,
-        "YTD": -4.48,
-        "12M": -5.72
+        "1W": 4.44,
+        "1M": -0.17,
+        "3M": -15.01,
+        "YTD": -3.06,
+        "12M": -3.75
       }
     },
     "ARM": {
@@ -73,13 +73,13 @@
       "category": "설계",
       "color": "#0091bd",
       "currency": "USD",
-      "currentPrice": 187.13,
+      "currentPrice": 187.6,
       "performance": {
-        "1W": 19.62,
-        "1M": 22.95,
-        "3M": -43.73,
-        "YTD": 63.1,
-        "12M": 64.11
+        "1W": 9.84,
+        "1M": 6.19,
+        "3M": -38.76,
+        "YTD": 63.51,
+        "12M": 65.59
       }
     },
     "TSM": {
@@ -89,13 +89,13 @@
       "category": "제조",
       "color": "#e30613",
       "currency": "USD",
-      "currentPrice": 347.09,
+      "currentPrice": 349.85,
       "performance": {
-        "1W": 9.35,
-        "1M": 9.24,
-        "3M": -22.03,
-        "YTD": 9.79,
-        "12M": 21.44
+        "1W": 4.93,
+        "1M": -3.48,
+        "3M": -22.21,
+        "YTD": 10.67,
+        "12M": 20.6
       }
     },
     "INTC": {
@@ -105,13 +105,13 @@
       "category": "제조",
       "color": "#0071c5",
       "currency": "USD",
-      "currentPrice": 56.87,
+      "currentPrice": 58.0,
       "performance": {
-        "1W": 10.81,
-        "1M": 10.9,
-        "3M": -53.61,
-        "YTD": 44.41,
-        "12M": 54.45
+        "1W": 8.11,
+        "1M": -2.78,
+        "3M": -54.47,
+        "YTD": 47.28,
+        "12M": 59.47
       }
     },
     "GFS": {
@@ -121,13 +121,13 @@
       "category": "제조",
       "color": "#00a651",
       "currency": "USD",
-      "currentPrice": 37.72,
+      "currentPrice": 38.04,
       "performance": {
-        "1W": 5.24,
-        "1M": 6.4,
-        "3M": -18.49,
-        "YTD": 3.02,
-        "12M": 3.7
+        "1W": 1.51,
+        "1M": -2.04,
+        "3M": -18.9,
+        "YTD": 3.9,
+        "12M": 5.18
       }
     },
     "ASML": {
@@ -137,13 +137,13 @@
       "category": "장비",
       "color": "#0f238c",
       "currency": "USD",
-      "currentPrice": 1350.0,
+      "currentPrice": 1365.01,
       "performance": {
-        "1W": 6.13,
-        "1M": 6.62,
-        "3M": -22.52,
-        "YTD": 16.71,
-        "12M": 28.62
+        "1W": 2.67,
+        "1M": -1.36,
+        "3M": -20.65,
+        "YTD": 18.01,
+        "12M": 29.93
       }
     },
     "AMAT": {
@@ -153,13 +153,13 @@
       "category": "장비",
       "color": "#f37021",
       "currency": "USD",
-      "currentPrice": 299.95,
+      "currentPrice": 302.12,
       "performance": {
-        "1W": 3.38,
-        "1M": -0.89,
-        "3M": -36.67,
-        "YTD": 12.13,
-        "12M": 17.57
+        "1W": -0.91,
+        "1M": -12.9,
+        "3M": -36.2,
+        "YTD": 12.94,
+        "12M": 17.24
       }
     },
     "LRCX": {
@@ -169,13 +169,13 @@
       "category": "장비",
       "color": "#003da5",
       "currency": "USD",
-      "currentPrice": 180.08,
+      "currentPrice": 181.28,
       "performance": {
-        "1W": 5.14,
-        "1M": -1.58,
-        "3M": -41.3,
-        "YTD": -2.25,
-        "12M": 5.01
+        "1W": -1.94,
+        "1M": -13.44,
+        "3M": -40.89,
+        "YTD": -1.6,
+        "12M": 3.91
       }
     },
     "KLAC": {
@@ -185,13 +185,13 @@
       "category": "장비",
       "color": "#6d2077",
       "currency": "USD",
-      "currentPrice": 138.4,
+      "currentPrice": 140.57,
       "performance": {
-        "1W": 4.29,
-        "1M": 9.09,
-        "3M": -26.22,
-        "YTD": 9.16,
-        "12M": 11.69
+        "1W": -0.24,
+        "1M": -3.62,
+        "3M": -24.76,
+        "YTD": 10.87,
+        "12M": 11.65
       }
     },
     "MU": {
@@ -201,13 +201,13 @@
       "category": "메모리",
       "color": "#00b2e2",
       "currency": "USD",
-      "currentPrice": 773.92,
+      "currentPrice": 771.03,
       "performance": {
-        "1W": 4.13,
-        "1M": 30.18,
-        "3M": -27.79,
-        "YTD": 145.54,
-        "12M": 191.37
+        "1W": -3.84,
+        "1M": 8.95,
+        "3M": -28.63,
+        "YTD": 144.62,
+        "12M": 179.08
       }
     },
     "005930.KS": {
@@ -217,13 +217,13 @@
       "category": "메모리",
       "color": "#1428a0",
       "currency": "USD",
-      "currentPrice": 137.46,
+      "currentPrice": 137.47,
       "performance": {
-        "1W": 3.91,
-        "1M": 8.12,
-        "3M": -30.53,
-        "YTD": 57.6,
-        "12M": 90.39
+        "1W": 3.93,
+        "1M": 8.13,
+        "3M": -30.52,
+        "YTD": 57.62,
+        "12M": 90.42
       }
     },
     "000660.KS": {
@@ -233,13 +233,13 @@
       "category": "메모리",
       "color": "#e4002b",
       "currency": "USD",
-      "currentPrice": 889.17,
+      "currentPrice": 881.57,
       "performance": {
-        "1W": -1.7,
-        "1M": 18.15,
-        "3M": -32.33,
-        "YTD": 93.71,
-        "12M": 134.0
+        "1W": -2.54,
+        "1M": 17.14,
+        "3M": -32.91,
+        "YTD": 92.05,
+        "12M": 132.0
       }
     },
     "SMCI": {
@@ -249,13 +249,13 @@
       "category": "AI 인프라",
       "color": "#00539b",
       "currency": "USD",
-      "currentPrice": 25.98,
+      "currentPrice": 27.4,
       "performance": {
-        "1W": 23.19,
-        "1M": 20.0,
-        "3M": -37.31,
-        "YTD": -16.09,
-        "12M": -16.49
+        "1W": 18.92,
+        "1M": 11.7,
+        "3M": -33.99,
+        "YTD": -11.5,
+        "12M": -11.81
       }
     },
     "DELL": {
@@ -265,13 +265,13 @@
       "category": "AI 인프라",
       "color": "#007db8",
       "currency": "USD",
-      "currentPrice": 348.72,
+      "currentPrice": 360.77,
       "performance": {
-        "1W": 16.9,
-        "1M": 25.43,
-        "3M": -36.49,
-        "YTD": 175.74,
-        "12M": 178.75
+        "1W": 11.8,
+        "1M": 7.72,
+        "3M": -32.6,
+        "YTD": 185.27,
+        "12M": 187.95
       }
     },
     "VRT": {
@@ -281,13 +281,13 @@
       "category": "AI 인프라",
       "color": "#00843d",
       "currency": "USD",
-      "currentPrice": 181.71,
+      "currentPrice": 186.97,
       "performance": {
-        "1W": 8.02,
-        "1M": 9.36,
-        "3M": -26.92,
-        "YTD": 3.6,
-        "12M": 13.84
+        "1W": 3.22,
+        "1M": 0.39,
+        "3M": -23.74,
+        "YTD": 6.6,
+        "12M": 12.6
       }
     },
     "CRWV": {
@@ -297,13 +297,13 @@
       "category": "AI 인프라",
       "color": "#ff6600",
       "currency": "USD",
-      "currentPrice": 52.27,
+      "currentPrice": 55.74,
       "performance": {
-        "1W": 26.75,
-        "1M": 32.3,
-        "3M": -39.85,
-        "YTD": -34.1,
-        "12M": -37.02
+        "1W": 18.19,
+        "1M": 15.33,
+        "3M": -38.16,
+        "YTD": -29.73,
+        "12M": -34.29
       }
     },
     "MSFT": {
@@ -313,13 +313,13 @@
       "category": "클라우드 & AI",
       "color": "#00a4ef",
       "currency": "USD",
-      "currentPrice": 458.91,
+      "currentPrice": 460.21,
       "performance": {
-        "1W": 8.67,
-        "1M": -5.29,
-        "3M": -8.15,
-        "YTD": -2.16,
-        "12M": -4.78
+        "1W": 8.98,
+        "1M": -6.56,
+        "3M": -7.4,
+        "YTD": -1.89,
+        "12M": -4.31
       }
     },
     "GOOGL": {
@@ -329,13 +329,13 @@
       "category": "클라우드 & AI",
       "color": "#4285f4",
       "currency": "USD",
-      "currentPrice": 289.92,
+      "currentPrice": 289.42,
       "performance": {
-        "1W": 10.42,
-        "1M": 9.37,
-        "3M": -14.12,
-        "YTD": -7.76,
-        "12M": -5.36
+        "1W": 8.8,
+        "1M": 2.67,
+        "3M": -15.4,
+        "YTD": -7.91,
+        "12M": -6.32
       }
     },
     "AMZN": {
@@ -345,13 +345,13 @@
       "category": "클라우드 & AI",
       "color": "#ff9900",
       "currency": "USD",
-      "currentPrice": 272.83,
+      "currentPrice": 273.24,
       "performance": {
-        "1W": 8.75,
-        "1M": 10.54,
-        "3M": 9.45,
-        "YTD": 20.45,
-        "12M": 20.0
+        "1W": 9.17,
+        "1M": 6.99,
+        "3M": 9.57,
+        "YTD": 20.64,
+        "12M": 19.62
       }
     },
     "META": {
@@ -361,13 +361,13 @@
       "category": "클라우드 & AI",
       "color": "#0668e1",
       "currency": "USD",
-      "currentPrice": 732.04,
+      "currentPrice": 730.22,
       "performance": {
-        "1W": 11.3,
-        "1M": 30.63,
-        "3M": -1.55,
-        "YTD": 12.93,
-        "12M": 11.49
+        "1W": 7.72,
+        "1M": 22.29,
+        "3M": -6.02,
+        "YTD": 12.65,
+        "12M": 10.76
       }
     }
   }
